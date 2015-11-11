@@ -15,3 +15,5 @@
     curl -o latest.dump `heroku pg:backups public-url`</br>
 <p>einspielen</p>
     pg_restore --verbose --clean --no-acl --no-owner -U sonja -d aocqa_development latest.dump
+
+<p>Source of information <a href="https://devcenter.heroku.com/articles/heroku-postgres-import-export">heroku</A>
