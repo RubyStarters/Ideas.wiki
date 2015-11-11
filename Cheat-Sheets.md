@@ -5,3 +5,5 @@ cheats sheets (basics) for:
 * git [[cs_git]]
 * heroku [[cs_heroku]]
 * database [[cs_db]]
+
+[Example Cheatsheet from RailsGirls](https://github.com/RubyStarters/Ideas/blob/master/RailsGirls-cheatsheet.pdf)
