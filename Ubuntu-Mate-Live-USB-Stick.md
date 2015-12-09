@@ -1,4 +1,6 @@
-### Installation Log
+### Bootstrapping Procedure
+
+or: how to create the USB-Stick yourself
 
 * Download [Ubuntu Mate 15.10 64-bit PC ISO](https://ubuntu-mate.org/wily/) 
 * Install ISO to USB-Stick using [Unetbootin](https://unetbootin.github.io/)
@@ -37,6 +39,11 @@
   * The PostgresQL gem pq need a library intstalled locally as a prerequesite  
   `sudo apt-get install libpq-dev`  
   `gem install sqlite3 pg paperclip devise`
+
+* Installing [Atom](https://atom.io/) Editor
+  `sudo add-apt-repository ppa:webupd8team/atom` 
+  `sudo apt-get update`
+  `sudo apt-get install <package name>`
 
 * Install Chromium Browser  
   `sudo apt-get install chromium-browser`
