@@ -2,6 +2,8 @@
 
 or: how to create the USB-Stick yourself
 
+We started with the 32-bit Version of Ubuntu to be able to run on older netbooks. That didn't boot on a Mac and wasn't bearable on netbooks with USB 2.0 interfaces anyways.
+
 * Download [Ubuntu Mate 15.10 64-bit PC ISO](https://ubuntu-mate.org/wily/) 
 * Install ISO to USB-Stick using [Unetbootin](https://unetbootin.github.io/)
   * Max out `Space used to preserve Files on Reboots`. We will use this file system to install Ruby, Rails and other useful tools.
