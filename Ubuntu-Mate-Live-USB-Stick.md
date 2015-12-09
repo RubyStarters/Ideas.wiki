@@ -7,7 +7,8 @@
 * Enable the local firewall (in the console: [Applications] - [System Tools] - [Mate Terminal])
   `sudo ufw enable`
 * Set up your network connection
-* Set your keyboard layout preferences in [System] - [Preferences] - [Hardware] - [Keyboard] - [Layouts]
+* Set your keyboard layout preferences in  
+  [System] - [Preferences] - [Hardware] - [Keyboard] - [Layouts]
 * Update package information  
   `sudo apt-get update && sudo apt-get dist-upgrade`
 
@@ -33,7 +34,7 @@
 * Install Rails  
   `gem install rails`
 
-* Install Chromium Browser
+* Install Chromium Browser  
   `sudo apt-get install chromium-browser`
 
-You can copy menu items from the start menu to the panel via _Right-Click_ on them and `Add this launucher to panel`
+* You can copy menu items from the start menu to the panel via _Right-Click_ on them and `Add this launucher to panel`
