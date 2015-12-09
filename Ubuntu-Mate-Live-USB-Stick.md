@@ -43,7 +43,7 @@ or: how to create the USB-Stick yourself
 * Installing [Atom](https://atom.io/) Editor  
   `sudo add-apt-repository ppa:webupd8team/atom`  
   `sudo apt-get update`  
-  `sudo apt-get install <package name>`
+  `sudo apt-get install atom`
 
 * Installing Git and a Gui for Git: Gitk  
   `sudo apt-get install git gitk`
