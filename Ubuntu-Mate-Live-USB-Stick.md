@@ -33,6 +33,10 @@
     
 * Install Rails  
   `gem install rails`
+* Other usefull gems are sqlite3 (to use SQLite as a development database), pg (to use PostgresQL on Heroku), paperclip (for image attachments), devise (for user authentification)
+  * The PostgresQL gem pq need a library intstalled locally as a prerequesite
+  `sudo apt-get install libpq-dev`
+  `gem install sqlite3 pg paperclip devise`
 
 * Install Chromium Browser  
   `sudo apt-get install chromium-browser`
