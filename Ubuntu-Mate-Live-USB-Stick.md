@@ -1,4 +1,4 @@
-# Installation Log
+### Installation Log
 
 * Download [Ubuntu Mate 15.10 64-bit PC ISO](https://ubuntu-mate.org/wily/) 
 * Install ISO to USB-Stick using [Unetbootin](https://unetbootin.github.io/)
@@ -10,6 +10,27 @@
 * Set your keyboard layout preferences in `System`-`Preferences`-`Hardware`-`Keyboard`-`Layouts`
 * Update package information  
   `sudo apt-get update && sudo apt-get dist-upgrade`
+
+* Installing Ruby via [RVM](http://rvm.io/)  
+  * Add Keys
+  `gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3`
+  * Install prerequesite curl
+    `sudo apt-get install curl`  
+  * Install rvm
+  `\curl -sSL https://get.rvm.io | bash -s stable`  
+  * Modify .bashrc (necessary due to mate-terminal)
+    `sudo pluma .bashrc`
+  * Enter as last line
+    `source /home/ubuntu-mate/.rvm/scripts/rvm`
+  * Save and leave editor pluma
+  * Close the terminal and open a new one
+  * Check correct installation of RVM
+    `type rvm | head -n1`
+    needs to respond with _rvm is a function_, otherwise the installation was not successfull
+  * Install the latest version of Ruby
+    `rvm install ruby`
+    
+    
 
 * Install Chromium Browser
   `sudo apt-get install chromium-browser`
