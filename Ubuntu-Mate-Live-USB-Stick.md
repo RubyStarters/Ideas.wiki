@@ -41,7 +41,7 @@ or: how to create the USB-Stick yourself
   `gem install sqlite3 pg paperclip devise`
 
 * Installing [Atom](https://atom.io/) Editor  
-  `sudo add-apt-repository ppa:webupd8team/atom` 
+  `sudo add-apt-repository ppa:webupd8team/atom`  
   `sudo apt-get update`  
   `sudo apt-get install <package name>`
 
