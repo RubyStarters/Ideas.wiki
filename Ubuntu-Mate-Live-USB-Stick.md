@@ -4,10 +4,10 @@
 * Install ISO to USB-Stick using [Unetbootin](https://unetbootin.github.io/)
   * Max out `Space used to preserve Files on Reboots`. We will use this file system to install Ruby, Rails and other useful tools.
 * Boot into the USB-Stick. Everything you are doing will be persisted, so that you only have to do it once.
-* Enable the local firewall (in the console: `Applications`-`System Tools`-`Mate Terminal`)
+* Enable the local firewall (in the console: [Applications]-[System Tools]-[Mate Terminal])
   `sudo ufw enable`
 * Set up your network connection
-* Set your keyboard layout preferences in `System`-`Preferences`-`Hardware`-`Keyboard`-`Layouts`
+* Set your keyboard layout preferences in [System]-[Preferences]-[Hardware]-[Keyboard]-[Layouts]
 * Update package information  
   `sudo apt-get update && sudo apt-get dist-upgrade`
 
@@ -30,7 +30,8 @@
   * Install the latest version of Ruby
     `rvm install ruby`
     
-    
+* Install Rails
+  `gem install rails`
 
 * Install Chromium Browser
   `sudo apt-get install chromium-browser`
