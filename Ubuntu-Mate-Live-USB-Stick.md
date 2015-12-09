@@ -50,11 +50,12 @@ or: how to create the USB-Stick yourself
 
 * Install offline documentation browser Zeal  
   `sudo apt-get install zeal`
-
-* Install Chromium Browser  
-  `sudo apt-get install chromium-browser`
   * Install docsets in [File] - [Options] - [Docsets]
   * Probably usefull are Bootstrap 3, CSS, HTML, Javascript, PostgreSQL, Ruby 2, Ruby On Rails 4, SQLite 
   * The [Download] Button starts the actual download, the [OK] doesn't.
+
+* Install Chromium Browser  
+  `sudo apt-get install chromium-browser`
+
 * You can copy menu items from the start menu to the panel via _Right-Click_ on them and  
   [Add this launucher to panel]
