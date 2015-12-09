@@ -45,6 +45,9 @@ or: how to create the USB-Stick yourself
   `sudo apt-get update`  
   `sudo apt-get install <package name>`
 
+* Installing Git and a Gui for Git: Gitk  
+  `sudo apt-get install git gitk`
+
 * Install Chromium Browser  
   `sudo apt-get install chromium-browser`
 
