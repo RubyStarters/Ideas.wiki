@@ -40,9 +40,9 @@ or: how to create the USB-Stick yourself
   `sudo apt-get install libpq-dev`  
   `gem install sqlite3 pg paperclip devise`
 
-* Installing [Atom](https://atom.io/) Editor
+* Installing [Atom](https://atom.io/) Editor  
   `sudo add-apt-repository ppa:webupd8team/atom` 
-  `sudo apt-get update`
+  `sudo apt-get update`  
   `sudo apt-get install <package name>`
 
 * Install Chromium Browser  
