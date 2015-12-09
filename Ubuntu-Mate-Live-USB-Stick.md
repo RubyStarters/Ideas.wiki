@@ -37,4 +37,5 @@
 * Install Chromium Browser  
   `sudo apt-get install chromium-browser`
 
-* You can copy menu items from the start menu to the panel via _Right-Click_ on them and `Add this launucher to panel`
+* You can copy menu items from the start menu to the panel via _Right-Click_ on them and  
+  [Add this launucher to panel]
