@@ -1,4 +1,4 @@
-We will user latest stable Ansible from Ansible's ppa:
+We will install use latest stable Ansible from their ppa:
 
 * Add package repository:  
   `sudo apt-add-repository ppa:ansible/ansible`
