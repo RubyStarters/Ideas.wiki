@@ -1,3 +1,3 @@
 * After installation of Ubuntu Mate with default options from one USB-stick to another 
 * Bootstrap the installation with running from a command line or terminal session:  
-`wget github.com/RubyStarters/bootstrap | bash -s `
+`wget github.com/RubyStarters/Ideas/bootstrap  | bash -s `
